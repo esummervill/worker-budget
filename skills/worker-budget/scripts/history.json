@@ -1,0 +1,49 @@
+{
+  "$comment": "Observed per-worker-class token usage (subagent tokens from task notifications). EWMA-updated by record.mjs (alpha 0.3). Seed values are generic starting points — your first few recorded runs will pull them toward your project's reality.",
+  "classes": {
+    "build-heavy": {
+      "desc": "Multi-slice TDD feature build with migrations + suites (phase workers)",
+      "ewma_tokens": 220000,
+      "observed": [],
+      "default_tier": "opus"
+    },
+    "build-standard": {
+      "desc": "Bounded build to a fixed spec, few slices (findings fixes, single-surface)",
+      "ewma_tokens": 160000,
+      "observed": [],
+      "default_tier": "opus",
+      "tier_note": "Candidate for sonnet once a run proves clean on a fixed spec"
+    },
+    "cartography": {
+      "desc": "System mapping / spec writing / audit synthesis",
+      "ewma_tokens": 140000,
+      "observed": [],
+      "default_tier": "opus"
+    },
+    "research": {
+      "desc": "Adversarial / landscape research with web search",
+      "ewma_tokens": 160000,
+      "observed": [],
+      "default_tier": "opus"
+    },
+    "release": {
+      "desc": "Merge + deploy + verify against checklists (mechanical, judgment-light)",
+      "ewma_tokens": 80000,
+      "observed": [],
+      "default_tier": "opus",
+      "tier_note": "Sonnet candidate — checklist-driven; keep opus while deploys carry prod risk"
+    },
+    "verify": {
+      "desc": "Independent re-verification of a worker's result",
+      "ewma_tokens": 75000,
+      "observed": [],
+      "default_tier": "sonnet"
+    },
+    "grind": {
+      "desc": "Mechanical inventory: greps, listings, file moves, count collection",
+      "ewma_tokens": 30000,
+      "observed": [],
+      "default_tier": "haiku"
+    }
+  }
+}

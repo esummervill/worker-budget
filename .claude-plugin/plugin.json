@@ -1,0 +1,8 @@
+{
+  "name": "worker-budget",
+  "description": "Deterministic subagent budgeting: per-worker-class token forecasts from observed history, model-tier recommendation, and a worker contract with success thresholds + escalation triggers.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Ethan Summervill"
+  }
+}

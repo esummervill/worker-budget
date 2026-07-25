@@ -1,0 +1,12 @@
+{
+  "$comment": "Last-known Claude API per-MTok USD pricing. STALENESS RULE: budget.mjs flags this file stale after stale_after_days; a Haiku scout then refreshes it from docs.anthropic.com. Never edit from a large model's memory — scout-verified only.",
+  "as_of": "2026-07-25",
+  "verified_by": "seed values at repo publication; first Haiku scout run should re-verify",
+  "stale_after_days": 14,
+  "tiers": {
+    "opus": { "model": "claude-opus-4-8", "input_per_mtok": 15.0, "output_per_mtok": 75.0 },
+    "sonnet": { "model": "claude-sonnet-5", "input_per_mtok": 3.0, "output_per_mtok": 15.0 },
+    "haiku": { "model": "claude-haiku-4-5-20251001", "input_per_mtok": 1.0, "output_per_mtok": 5.0 }
+  },
+  "notes": "On subscription plans, session rate limits are not queryable in-session; the budgeter treats OBSERVED tokens-per-worker (history.json) as the rate-limit impact proxy — the constraint that actually bites is often session-token exhaustion, not dollars."
+}
